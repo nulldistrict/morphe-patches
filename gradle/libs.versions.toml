@@ -1,7 +1,7 @@
 [versions]
 morphe-patcher = "2.8.2"
 #noinspection GradleDependency
-smali = "a68ae1212f"
+smali = "4220ae75f7"
 gson = "2.15.0"
 animalsniffer = "2.0.1"
 gummy-bears = "0.16.0"
