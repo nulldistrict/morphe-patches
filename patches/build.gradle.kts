@@ -15,7 +15,7 @@ group = "app.template"
 patches {
     about {
         name = "Morphe Patches"
-        description = "VSCO patches for Morphe"
+        description = "VSCO and Twitter/X patches for Morphe"
         source = "git@github.com:nulldistrict/morphe-patches.git"
         author = "nulldistrict"
         contact = "na"

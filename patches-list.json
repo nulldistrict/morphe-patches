@@ -3,6 +3,33 @@
   "version": "1.0.0",
   "patches": [
     {
+      "name": "Bring back Twitter",
+      "description": "Restores Twitter branding: bird logo, app name, splash screen, and blue color scheme.",
+      "default": true,
+      "category": "Twitter",
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.54.3-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Download posts",
       "description": "Adds configurable original-quality downloads, profile tools, feed cleanup, media controls, and privacy options.",
       "default": true,
@@ -70,6 +97,33 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hook feature flags",
+      "description": "Hooks the feature flag system to override specific flags (disable ads, paywalls).",
+      "default": true,
+      "category": "Twitter",
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.54.3-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]
