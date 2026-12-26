@@ -30,6 +30,33 @@
       "options": []
     },
     {
+      "name": "Disable telemetry",
+      "description": "Prevents the app from sending analytics and scribe events.",
+      "default": true,
+      "category": "Twitter",
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.54.3-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Download posts",
       "description": "Adds configurable original-quality downloads, profile tools, feed cleanup, media controls, and privacy options.",
       "default": true,
@@ -71,32 +98,25 @@
       "options": []
     },
     {
-      "name": "Example Patch",
-      "description": "Example patch to start with.",
+      "name": "Hook feature flags",
+      "description": "Hooks the feature flag system to override specific flags (disable ads, paywalls).",
       "default": true,
-      "category": null,
+      "category": "Twitter",
       "compatiblePackages": [
         {
-          "packageName": "com.example.app",
-          "name": "XYZ app",
+          "packageName": "com.twitter.android",
+          "name": "X",
           "description": null,
-          "apkFileType": "APK",
-          "appIconColor": "#FF0045",
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "2.0.0",
+              "version": "12.54.3-prod.01",
               "versionCodes": null,
               "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "1.0.2",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
+              "minSdk": 29,
               "description": null
             }
           ]
@@ -105,8 +125,35 @@
       "options": []
     },
     {
-      "name": "Hook feature flags",
-      "description": "Hooks the feature flag system to override specific flags (disable ads, paywalls).",
+      "name": "Show sensitive media",
+      "description": "Bypasses sensitive content warnings so media is shown directly.",
+      "default": true,
+      "category": "Twitter",
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.54.3-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium features",
+      "description": "Bypasses subscription checks to unlock premium features like downloads and long posts.",
       "default": true,
       "category": "Twitter",
       "compatiblePackages": [
@@ -165,6 +212,33 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Use twitter.com for sharing",
+      "description": "Replaces x.com with twitter.com in shared URLs.",
+      "default": true,
+      "category": "Twitter",
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.54.3-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]
