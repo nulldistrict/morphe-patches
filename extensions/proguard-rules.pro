@@ -1,13 +1,22 @@
-# R8 rules shared by all extensions (applied in settings.gradle.kts).
-
 -dontobfuscate
 -dontoptimize
 -keepattributes *
-
-# Extension classes are only called by bytecode that patches add, so R8 sees no uses of them.
-# Keep everything except the Kotlin standard library, which R8 then trims to what extension code
-# uses. Listing only your extension packages here would also shrink other libraries, but a package
-# missing from that list is removed without any build error.
--keep class !kotlin.**,!kotlinx.**,** {
-    *;
+-keep class app.morphe.** {
+  *;
 }
+-keep class app.revanced.** {
+  *;
+}
+-keep class com.google.** {
+  *;
+}
+-keep class app.template.** {
+  *;
+}
+
+# Media3 and Guava retain descriptors for compile-time-only annotations after relocation.
+-dontwarn app.morphe.extension.crimera.internal.google.errorprone.annotations.**
+-dontwarn app.morphe.extension.crimera.internal.google.j2objc.annotations.**
+-dontwarn javax.annotation.**
+-dontwarn kotlin.annotations.jvm.**
+-dontwarn org.checkerframework.**

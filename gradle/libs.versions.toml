@@ -1,17 +1,34 @@
 [versions]
-morphe-patcher = "2.8.2"
+morphe-patcher = "2.9.1"
+morphe-patches-library = "2.3.3"
 #noinspection GradleDependency
-smali = "4220ae75f7"
+smali = "a68ae1212f"
 gson = "2.15.0"
+annotation = "1.9.1"
+appcompat = "1.7.1"
+media3 = "1.11.0"
+shadow = "9.6.1"
 animalsniffer = "2.0.1"
-gummy-bears = "0.16.0"
+gummy-bears = "0.15.0"
+# Keep the published coordinate; settings.gradle.kts substitutes the vendored source in composite builds.
+piko-library = "0.11.0-dev.2"
 
 [libraries]
+morphe-patcher = { module = "io.github.morpheapp:morphe-patcher", version.ref = "morphe-patcher" }
+morphe-patches-library = { module = "app.morphe:morphe-patches-library", version.ref = "morphe-patches-library" }
+morphe-extensions-library = { module = "app.morphe:morphe-extensions-library", version.ref = "morphe-patches-library" }
+# Vendored piko libraries. One release carries both artifacts, so they share one version.
+piko-patches-library = { module = "app.crimera:piko-patches-library", version.ref = "piko-library" }
+piko-extension-library = { module = "app.crimera:piko-extension-library", version.ref = "piko-library" }
+morphe-bytecode = { module = "crimera:morphe-bytecode", version = "0.1.5" }
+annotation = { module = "androidx.annotation:annotation", version.ref = "annotation" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
-android-api-signature = { module = "com.toasttab.android:gummy-bears-api-26", version.ref = "gummy-bears" }
-# Gradle plugins adds the dependency during build, this declaration is here only for dependabot to provide updates.
-#noinspection UnusedVersionCatalogEntry
-morphe-patcher = { module = "app.morphe:morphe-patcher", version.ref = "morphe-patcher" }
+media3-muxer = { module = "androidx.media3:media3-muxer", version.ref = "media3" }
+media3-extractor = { module = "androidx.media3:media3-extractor", version.ref = "media3" }
+android-api-signature = { module = "com.toasttab.android:gummy-bears-api-29", version.ref = "gummy-bears" }
 
 [plugins]
+android-library = { id = "com.android.library" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
 animalsniffer = { id = "ru.vyarus.animalsniffer", version.ref = "animalsniffer" }
