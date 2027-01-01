@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **58 patches** across **3 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0** (`main`) · **59 patches** across **4 apps** · back to [README](README.md)
 
 ---
 
@@ -11,6 +11,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock pro** | Unlocks pro subscription features. |
+
+---
+
+## Instants (com.instagram.moonshot)
+
+**Supported versions:** `460.0.0.51.74`
+
+| Patch | Details |
+|---|---|
+| **Bypass region lock** | Skips the eligibility check that blocks access after login. |
 
 ---
 

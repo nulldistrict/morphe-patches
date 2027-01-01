@@ -3,6 +3,40 @@
   "version": "1.0.0",
   "patches": [
     {
+      "name": "Bypass region lock",
+      "description": "Skips the eligibility check that blocks access after login.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.instagram.moonshot",
+          "name": "Instants",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#7B2BF9",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "460.0.0.51.74",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Download posts",
       "description": "Adds configurable original-quality downloads, profile tools, feed cleanup, media controls, and privacy options.",
       "default": true,

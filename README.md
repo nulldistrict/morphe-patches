@@ -19,13 +19,14 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/nulldistrict/morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**58 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0](https://github.com/nulldistrict/morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**59 patches** across **4 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**Atoms.**](PATCHES.md#atoms-appgetatomsandroid) | 1 | `3.3.6` | [`app.getatoms.android`](https://play.google.com/store/apps/details?id=app.getatoms.android) |
-| 2 | [**NewX**](PATCHES.md#newx-comtwitterandroid) | 55 | `12.48.1-prod.01`, `12.49.0-prod.01`, `12.50.0-prod.01`, `12.53.0-prod.01`, `12.54.3-prod.01` | [`com.twitter.android`](https://play.google.com/store/apps/details?id=com.twitter.android) |
-| 3 | [**VSCO: Photo &amp; Video Editor**](PATCHES.md#vsco-photo--video-editor-comvscocam) | 2 | `489.1`, `501.2` | [`com.vsco.cam`](https://play.google.com/store/apps/details?id=com.vsco.cam) |
+| 2 | [**Instants**](PATCHES.md#instants-cominstagrammoonshot) | 1 | `460.0.0.51.74` | [`com.instagram.moonshot`](https://play.google.com/store/apps/details?id=com.instagram.moonshot) |
+| 3 | [**NewX**](PATCHES.md#newx-comtwitterandroid) | 55 | `12.48.1-prod.01`, `12.49.0-prod.01`, `12.50.0-prod.01`, `12.53.0-prod.01`, `12.54.3-prod.01` | [`com.twitter.android`](https://play.google.com/store/apps/details?id=com.twitter.android) |
+| 4 | [**VSCO: Photo &amp; Video Editor**](PATCHES.md#vsco-photo--video-editor-comvscocam) | 2 | `489.1`, `501.2` | [`com.vsco.cam`](https://play.google.com/store/apps/details?id=com.vsco.cam) |
 <!-- PATCHES_END -->
 
 ### 🛠️ Building locally
